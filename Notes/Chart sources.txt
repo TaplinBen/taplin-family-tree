@@ -1,0 +1,127 @@
+﻿Chava Hendel Taplin • Family tradition from two charts
+F means father and M means mother. The early lineage is undocumented.
+
+P001 | Chavi (Chava Hendel) Taplin | start | existing | existing / 374650923330012357
+P002 | Eliahu (Eliyahu) Pollak | F of P001 | existing | existing / 365329475190013136
+P003 | Rivka Rachel (Rózsa) Pollak | M of P002 | existing | existing / 364472912730005089
+P004 | Rabbi Yakov Gershon Banet | F of P003 | existing | existing / 6000000015282935109
+P005 | Rabbi Eliyahu Banet | F of P004 | existing | existing / 6000000015282883430
+P006 | Rabbi Moshe Mordechai Banet of Stomfa | F of P005 | existing | existing / 6000000000643202311
+P007 | Rabbi Yaakov (Joachim Markus) Banet of Stomfa | F of P006 | existing | existing / 6000000000643202274
+P008 | Rabbi Yochanan (Joachim) Banet, Dayan of Alt-Ofen | F of P007 | existing | existing / 6000000000643202336
+P009 | Rivka (Rebecca) Banet | M of P008 | existing | existing / 6000000003253156630
+P010 | Eidel Rokeach (photo reads Eidel Ester? Rokeach) | M of P009 | Geni | T0156 / 4208896651320030890
+P011 | Rabbi Naftali Hirsch HaCohen Katz II, Smikhat Hakhamim | F of P010 | Geni | T0179 / 6000000000774749044
+P012 | Édel Katz (Margaliot-Shtengen) | M of P011 | Geni | T0214 / 6000000007034980301
+P013 | Rbzn. Sheindel Margolios-Stengen | M of P012 | alternative | —
+P014 | Rabbi Moshe Mordechai Halevi Margolioth | F of P013 | photo 1 | —
+P015 | Jutta bat Jacob Margolios | M of P014 | photo 1 | —
+P016 | Mrs. Margolios, AB”D Eisenstadt | M of P015 | photo 1 | —
+P017 | Rabbi Shlomo Habarzel Lieberman of Eisenstadt | F of P016 | photo 1 | —
+P018 | Rabbi Yehuda Lieberman of Eisenstadt | F of P017 | photo 1 | —
+P019 | Harav Mordechai | F of P018 | photo 1 | —
+P020 | Harav Shlomo MiBreala | F of P019 | photo 1 | —
+P021 | Harav Mordechai MiKolna | F of P020 | photo 1 | —
+P022 | Wife of Rashbat | M of P021 | photo 1 | —
+P023 | Rabbenu Eliezer ben Nassan (Ra’avan) | F of P022 | photo 1 | T1012 / 6000000082679140591
+P024 | Unnamed daughter of Eliezer | M of P023 | photo 1 | T1052 / 6000000082680240950
+P025 | Rabbi Eliezer ben Rabbenu Gershom | F of P024 | photo 1 | T1084 / 6000000082680087918
+P026 | Rabbeinu Gershom ben Yehudah, Me’or HaGolah | F of P025 | photo 1 | T1105 / 6000000015797728437
+P027 | Yehuda “Zakkai” ben Machir | F of P026 | alternative | —
+P028 | Machir ben Nathan | F of P027 | photo 1 | —
+P029 | Nathan Kalonymus ben Machir Todros | F of P028 | photo 1 | —
+P030 | Machir Todros ben Yehudah Zakai | F of P029 | photo 1 | —
+P031 | Yehudah Zakkai ben Yitzhak | F of P030 | photo 1 | —
+P032 | “Isaac the Jew”, Charlemagne’s diplomat | F of P031 | photo 1 | —
+P033 | Natronai ibn Habibai, Exilarch of Pumbeditha and Almeria | F of P032 | photo 1 | —
+P034 | Yehudai “Habibai” ben Natronai, Exilarch of Pumbeditha and Carcassonne | F of P033 | photo 1 | —
+P035 | Salome bat Hisdai Shahrijar | M of P034 | photo 1 | —
+P036 | Hisdai Shahrijar “Sheshna” ben Bustanai | F of P035 | photo 1 | —
+P037 | Hananya “Bustenai” ben Haninai | F of P036 | photo 1 | —
+P038 | Hananya “Hanan of Iskiya” bar Adoi ben Hophni | F of P037 | photo 1 | —
+P039 | Hophni Haninai ben Ahunai | F of P038 | photo 1 | —
+P040 | Ahunai ben Haninai (Exilarch Huna Mar II) | F of P039 | photo 1 | —
+P041 | Haninai ben Mar Mari | F of P040 | photo 1 | —
+P042 | Mar Mari ben Mar Zutra I | F of P041 | photo 1 | —
+P043 | Zutra “the Pious” ben Kahana | F of P042 | photo 1 | —
+P044 | Kahana ben Abba Mari | F of P043 | photo 1 | —
+P045 | Mar Sutra | F of P044 | photo 1 | —
+P046 | Musa “Rav Papa” bar Yosef | F of P045 | photo 1 | —
+P047 | Yosef bar Yosef | F of P046 | photo 1 | —
+P048 | Peninah ben Da’ud | M of P047 | photo 1 | —
+P049 | Da’ud ben Nachum | F of P048 | photo 1 | —
+P050 | Judah Nachum ben Achaya (Nachum II) | F of P049 | photo 1 | —
+P051 | Achaya bar Akkub | F of P050 | photo 1 | —
+P052 | Ya’akov ben Shlomo | F of P051 | photo 1 | —
+P053 | Shlomo ben Hunya | F of P052 | photo 1 | —
+P054 | Hunya ben Nathan | F of P053 | photo 1 | —
+P055 | Nathan (do Zuzita, Babylon) ben Shalom | F of P054 | photo 1 | —
+P056 | Shalom II ben Hizkiya | F of P055 | photo 1 | —
+P057 | Hizkiya Rosh Golah of Judah ben Shehanya (Hizkiya III) | F of P056 | photo 1 | —
+P058 | Shechanya II ibn Da’ud | F of P057 | photo 1 | —
+P059 | Da’ud ben Shemaya | F of P058 | photo 1 | —
+P060 | Shemaya I ben Shlomo | F of P059 | photo 1 | —
+P061 | Shlomo III ibn Da’ud | F of P060 | photo 1 | —
+P062 | Da’ud ibn Akkub | F of P061 | photo 1 | —
+P063 | Akkub ben Elioenai | F of P062 | photo 1 | —
+P064 | Elioenai ben Neariah | F of P063 | photo 1 | —
+P065 | Neriyah | F of P064 | photo 1 | —
+P066 | Bariah ben Shemaya | F of P065 | photo 1 | —
+P067 | Semaya ben Shechanya | F of P066 | photo 1 | —
+P068 | Shechanya ben Ovadya | F of P067 | photo 1 | —
+P069 | Obaja ben Amay (Aranan) | F of P068 | photo 1 | —
+P070 | Arnan ben Rafaya | F of P069 | photo 1 | —
+P071 | Refaya ben Chananya | F of P070 | photo 1 | —
+P072 | Yeshaiah ben Hananya | F of P071 | photo 1 | —
+P073 | Hananya, 5th Exilarch | F of P072 | photo 1 | —
+P074 | Zerubbabel / זרובבל | F of P073 | photo 1 | —
+P075 | Salathial ben Jechaniah | F of P074 | photo 1 | —
+P076 | Jechaniah / יהויכין | F of P075 | photo 1 | —
+P077 | Jehoiakim / יהויקים | F of P076 | photo 1 | —
+P078 | Josiah / יאשיהו | F of P077 | photo 1 | —
+P079 | Amon / אמון | F of P078 | photo 1 | —
+P080 | Menasseh / מנשה | F of P079 | photo 1 | —
+P081 | Hephzi-bah / חפצי בה | M of P080 | photo 1 | —
+P082 | Isaiah the Prophet / ישעיהו | F of P081 | photo 1 | —
+P083 | Amoz / אמוץ | F of P082 | photo 1 | —
+P084 | Jehoash / יואש | F of P083 | photo 1 | —
+P085 | Ahaziah / אחזיהו | F of P084 | photo 1 | —
+P086 | Jehoram / יהורם | F of P085 | photo 1 | —
+P087 | Jehoshaphat / יהושפט | F of P086 | photo 1 | —
+P088 | Asa / אסא | F of P087 | photo 1 | —
+P089 | Abijah / אביה | F of P088 | photo 1 | —
+P090 | Rehoboam / רחבעם | F of P089 | photo 1 | —
+P091 | Solomon / שלמה | F of P090 | photo 1 | —
+P092 | David / דוד | F of P091 | photo 1 | —
+P093 | Jesse / ישי | F of P092 | photo 1 | —
+P094 | Obed / עובד | F of P093 | photo 1 | —
+P095 | Boaz / בעז | F of P094 | photo 1 | —
+P096 | Salmon / שלמון | F of P095 | photo 1 | —
+P097 | Nahshon ben Aminadav / נחשון | F of P096 | photo 1 | —
+P098 | Amminadav / עמינדב | F of P097 | red pencil | —
+P099 | Ram / רם | F of P098 | red pencil | —
+P100 | Hezron / חצרון | F of P099 | red pencil | —
+P101 | Peretz / פרץ | F of P100 | red pencil | —
+P102 | Judah / יהודה | F of P101 | photo 1 | —
+P103 | Jacob / יעקב | F of P102 | inferred bridge | —
+P104 | Isaac / יצחק | F of P103 | photo 2, inferred link | —
+P105 | Abraham / אברהם | F of P104 | photo 2 | —
+P106 | Terah / תרח | F of P105 | photo 2 | —
+P107 | Nahor / נחור | F of P106 | photo 2 | —
+P108 | Serug / שרוג | F of P107 | photo 2 | —
+P109 | Reu / רעו | F of P108 | photo 2 | —
+P110 | Peleg / פלג | F of P109 | photo 2 | —
+P111 | Eber / עבר | F of P110 | photo 2 | —
+P112 | Shelah / שלח | F of P111 | photo 2 | —
+P113 | Arpachshad / ארפכשד | F of P112 | photo 2 | —
+P114 | Shem / שם | F of P113 | photo 2 | —
+P115 | Noah / נח | F of P114 | photo 2 | —
+P116 | Lamech / למך | F of P115 | photo 2 | —
+P117 | Methuselah / מתושלח | F of P116 | photo 2 | —
+P118 | Enoch / חנוך | F of P117 | photo 2 | —
+P119 | Jared / ירד | F of P118 | photo 2 | —
+P120 | Mahalalel / מהללאל | F of P119 | photo 2 | —
+P121 | Kenan / קינן | F of P120 | photo 2 | —
+P122 | Enosh / אנוש | F of P121 | photo 2 | —
+P123 | Seth / שת | F of P122 | photo 2 | —
+P124 | Adam / אדם | F of P123 | photo 2 | —
